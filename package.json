@@ -1,0 +1,23 @@
+{
+  "name": "aergia",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "mkdir -p dist && zip -r dist/aergia.zip manifest.json background.js content.js icons/",
+    "dev": "open -a 'Google Chrome' --args --no-first-run --load-extension=$(pwd)"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JamesHarringtonDev/Aergia.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/JamesHarringtonDev/Aergia/issues"
+  },
+  "homepage": "https://github.com/JamesHarringtonDev/Aergia#readme"
+}
