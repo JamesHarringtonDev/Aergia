@@ -6,7 +6,12 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "mkdir -p dist && zip -r dist/aergia.zip manifest.json background.js content.js icons/",
-    "dev": "open -a 'Google Chrome' --args --no-first-run --load-extension=$(pwd)"
+    "dev:chrome": "open -a 'Google Chrome' --args --no-first-run --load-extension=$(pwd)",
+    "dev:edge": "open -a 'Microsoft Edge' --args --no-first-run --load-extension=$(pwd)",
+    "dev:brave": "open -a 'Brave Browser' --args --no-first-run --load-extension=$(pwd)",
+    "dev:opera": "open -a 'Opera' --args --no-first-run --load-extension=$(pwd)",
+    "dev:arc": "open -a 'Arc' --args --no-first-run --load-extension=$(pwd)",
+    "dev:firefox": "node scripts/build-firefox.js && npx web-ext build --source-dir dist/firefox --artifacts-dir dist/firefox/web-ext-artifacts --overwrite-dest"
   },
   "repository": {
     "type": "git",

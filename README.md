@@ -57,6 +57,21 @@ npm run build
 
 Produces `dist/aergia.zip` ready to upload to the Chrome Web Store or share manually.
 
+### Install permanently in Firefox Developer Edition
+
+Firefox requires extensions to be signed unless you're using Firefox Developer Edition with signature checking disabled.
+
+1. Download [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/)
+2. Open `about:config`, search for `xpinstall.signatures.required` and set it to `false`
+3. Run the build:
+   ```bash
+   npm run dev:firefox
+   ```
+4. Open `about:addons` → click the gear icon → "Install Add-on From File"
+5. Select the `.xpi` from `dist/firefox/web-ext-artifacts/`
+
+The extension will now persist across Firefox restarts.
+
 ---
 
 ## What's coming next
